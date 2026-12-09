@@ -51,7 +51,7 @@ python deliver.py 3 --person   # person in the way: stop and re-plan
 |---|---|
 | ![](images/route_table_3.png) | ![](images/replan_table_3.png) |
 
-> **Note:** the robot's original 2022 code was written by a teammate. This is a re-implementation added in 2026, written with AI assistance, to document how the table routing works. I can walk through and explain every part of it.
+> **Note:** the robot's original 2022 code was written by a teammate. This is a re-implementation later, written with AI assistance, to document how the table routing works. I can walk through and explain every part of it.
 
 ## How A* works here
 A* picks the next grid cell with the lowest **f(n) = g(n) + h(n)**, where *g* is the cost from the start and *h* is a heuristic estimate to the goal — giving the shortest path to the table on the pre-mapped layout.
